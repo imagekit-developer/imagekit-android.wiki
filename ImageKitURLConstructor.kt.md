@@ -1,4 +1,4 @@
-# Documentation
+# ImageKit URL Constructor Methods
 
 ## `fun width(width: Float): ImagekitUrlConstructor`
 
