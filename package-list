@@ -1,0 +1,11 @@
+$dokka.format:markdown
+$dokka.linkExtension:md
+
+com.imagekit.android
+com.imagekit.android.data
+com.imagekit.android.entity
+com.imagekit.android.exception
+com.imagekit.android.injection.component
+com.imagekit.android.injection.module
+com.imagekit.android.retrofit
+com.imagekit.android.util

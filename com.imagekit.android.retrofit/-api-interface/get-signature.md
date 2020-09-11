@@ -1,0 +1,6 @@
+[imagekit](../../index.md) / [com.imagekit.android.retrofit](../index.md) / [ApiInterface](index.md) / [getSignature](./get-signature.md)
+
+# getSignature
+
+`@GET abstract fun getSignature(@Url url: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`!, @HeaderMap headerMap: `[`MutableMap`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-mutable-map/index.html)`<`[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`!, `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`!>!, @Query("expire") expire: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`!): Single<`[`SignatureResponse`](../../com.imagekit.android.entity/-signature-response/index.md)`!>!`
+`@GET abstract fun getSignature(@Url url: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`!, @Query("expire") expire: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`!): Single<`[`SignatureResponse`](../../com.imagekit.android.entity/-signature-response/index.md)`!>!`
